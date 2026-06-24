@@ -1,0 +1,65 @@
+Mini Project 2: Digital Based Shape Generator using Python
+
+1.Project Title 
+Digital Based Shape Generator using Python
+2. Problem Statement
+To design and implement a program that generates different digital shapes such as square, rectangle, triangle, pyramid, and circle using pattern printing techniques in Python..
+3. Objective
+• To generate different shapes using patterns
+• To understand nested loops
+• To use conditional statements
+• To improve logical thinking using pattern programming
+4. Tools Used
+•	Python 3
+•	VS Code / IDLE
+5. Description
+This project generates digital shapes based on user input. The user selects a shape name from the menu, and the program prints the selected shape using stars (*). The program uses loops and conditional statements to create different patterns.
+6. Algorithm
+•  Start the program
+•  Ask user to enter shape name
+•  Set size value
+•  If shape is square → print equal rows and columns
+•  If shape is rectangle → print different rows and columns
+•  If shape is triangle → print increasing stars
+•  If shape is pyramid → print centered triangle
+•  If shape is circle → use mathematical condition
+•  If invalid input → display error message
+•  Stop
+7. Program (Python Code)
+shape = input("Enter shape (square, rectangle, triangle, pyramid, circle): ")
+
+n = 3   # size
+
+if shape == "square":
+    for i in range(n):
+        print("* " * n)
+
+elif shape == "rectangle":
+    for i in range(n):
+        print("* " * (n + 3))
+
+elif shape == "triangle":
+    for i in range(1, n + 1):
+        print("* " * i)
+
+elif shape == "pyramid":
+    for i in range(1, n + 1):
+        print(" " * (n - i) + "* " * i)
+
+elif shape == "circle":
+    r = 5
+    for i in range(-r, r + 1):
+        for j in range(-r, r + 1):
+            if i*i + j*j <= r*r:
+                print("*", end=" ")
+            else:
+                print(" ", end=" ")
+        print()
+
+else:
+    print("Invalid shape name!")
+
+9. Result
+The program successfully generates different digital shapes based on user input.
+10. Conclusion
+This project demonstrates how Python can be used to create digital shapes using loops and conditional statements. It improves logical thinking and understanding of pattern programming concepts
